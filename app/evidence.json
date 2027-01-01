@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mkultra",
+    "title": "MKULTRA historical experimentation",
+    "status": "established",
+    "domain": "History",
+    "source": "https://www.intelligence.senate.gov/1977/08/03/hearings-joint-hearing-subcommittee-health-and-scientific-research-committee-human-resources-project/",
+    "summary": "Senate hearings document CIA behavioral experiments; no evidence here of satellite V2K."
+  },
+  {
+    "id": "microwave-auditory",
+    "title": "Microwave auditory effect",
+    "status": "established",
+    "domain": "Biophysics",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8733248/",
+    "summary": "Pulsed RF can induce auditory sensations under studied conditions; this does not establish covert speech delivery."
+  },
+  {
+    "id": "directed-energy",
+    "title": "Directed-energy research",
+    "status": "established",
+    "domain": "Engineering",
+    "source": "https://www.jnlwp.defense.gov/",
+    "summary": "Government research into nonlethal directed energy exists; applications differ substantially."
+  },
+  {
+    "id": "satcom",
+    "title": "Satellite communications and sensing",
+    "status": "established",
+    "domain": "Space",
+    "source": "https://www.nasa.gov/",
+    "summary": "Satellites relay signals and collect remote sensing data; this does not establish brain targeting."
+  },
+  {
+    "id": "ahi-assessment",
+    "title": "Intelligence community anomalous health incidents assessment",
+    "status": "assessed",
+    "domain": "Intelligence",
+    "source": "https://www.dni.gov/files/ODNI/documents/assessments/NIC-Unclassified-ICA-Updated-Assessment-AHI-December2024.pdf",
+    "summary": "Agencies differ on RF capability assessments; no confirmation of satellite V2K."
+  },
+  {
+    "id": "xkeyscore",
+    "title": "XKEYSCORE public reporting",
+    "status": "reported",
+    "domain": "SIGINT",
+    "source": "https://www.theguardian.com/world/2013/jul/31/nsa-top-secret-program-online-data",
+    "summary": "Public reporting describes signals-intelligence search and analysis, not a public API or neural interface."
+  },
+  {
+    "id": "satellite-v2k",
+    "title": "Operational satellite voice-to-skull system",
+    "status": "unverified",
+    "domain": "Hypothesis",
+    "source": null,
+    "summary": "No independent replicable demonstration or authenticated operational evidence."
+  },
+  {
+    "id": "remote-thoughts",
+    "title": "Satellite-based arbitrary thought decoding",
+    "status": "unverified",
+    "domain": "Hypothesis",
+    "source": null,
+    "summary": "No demonstrated ability to decode arbitrary mental content remotely from orbit."
+  }
+]
